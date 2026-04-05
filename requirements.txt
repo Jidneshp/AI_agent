@@ -1,0 +1,8 @@
+ipykernel
+dotenv
+langchain_community
+langchain_core
+langgraph
+langchain_google_genai
+youtube-search-python
+youtube-search
