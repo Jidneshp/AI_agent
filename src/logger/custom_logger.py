@@ -1,7 +1,8 @@
 import os
 import logging
-from datetime import datetime
 import structlog
+from datetime import datetime
+
 
 class CustomLogger:
     def __init__(self, log_dir='logs'):
