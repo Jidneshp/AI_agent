@@ -46,7 +46,7 @@ class CustomLogger:
                 structlog.processors.EventRenamer(to='event'),
                 structlog.processors.JSONRenderer()
             ],
-            logger_factory=structlog.stdlib.stdlib.LoggerFactory(),
+            logger_factory=structlog.stdlib.LoggerFactory(),
             cache_logger_on_first_use=True
         )
 
